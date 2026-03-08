@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Common Ground Network</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #3C3C3C;
+    background-color: #FFFFFF;
+  }
+  a { text-decoration: none; }
+
+  header, footer { text-align: center; padding: 20px; }
+
+  .hero {
+    background-color: #E8F0F5;
+    padding: 50px 20px;
+  }
+
+  .hero h1 { color: #3675B3; font-size: 3em; margin: 0.2em 0; }
+  .hero h2 { color: #323232; font-size: 1.5em; margin: 0.2em 0 1em 0; }
+
+  .hero p {
+    font-size: 1em;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+  }
+
+  .cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #66CC99;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+  }
+
+  .cta-button:hover { background-color: #009966; }
+
+  .hero-image {
+    width: 200px;
+    height: 200px;
+    margin: 25px auto;
+  }
+
+  svg { width: 100%; height: 100%; }
+
+  .line {
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    animation: draw 2s forwards;
+  }
+
+  @keyframes draw {
+    to { stroke-dashoffset: 0; }
+  }
+
+  .values {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    background-color: #F4F8FA;
+    flex-wrap: wrap;
+  }
+
+  .value-item {
+    text-align: center;
+    max-width: 220px;
+    margin-bottom: 20px;
+  }
+
+  .value-item h3 {
+    color: #3675B3;
+    font-size: 1.2em;
+  }
+
+  .value-item p {
+    font-size: 0.95em;
+  }
+
+  footer {
+    background-color: #1E3C5A;
+    color: #FFFFFF;
+    padding: 20px;
+  }
+
+  @media screen and (max-width: 768px) {
+
+    .values {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero h1 { font-size: 2em; }
+    .hero h2 { font-size: 1.2em; }
+
+    .hero-image {
+      width: 150px;
+      height: 150px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+
+<h1>Common Ground Network</h1>
+<h2>Different paths. One ground.</h2>
+
+<div class="hero-image">
+
+<svg viewBox="0 0 200 200">
+
+<circle cx="100" cy="100" r="95"
+stroke="#3675B3"
+stroke-width="4"
+fill="#E8F0F5"/>
+
+<line x1="100" y1="5" x2="100" y2="195"
+stroke="#66CC99"
+stroke-width="2"
+class="line"
+style="animation-delay:0s"/>
+
+<line x1="5" y1="100" x2="195" y2="100"
+stroke="#66CC99"
+stroke-width="2"
+class="line"
+style="animation-delay:0.2s"/>
+
+<line x1="30" y1="30" x2="170" y2="170"
+stroke="#66CC99"
+stroke-width="2"
+class="line"
+style="animation-delay:0.4s"/>
+
+<line x1="30" y1="170" x2="170" y2="30"
+stroke="#66CC99"
+stroke-width="2"
+class="line"
+style="animation-delay:0.6s"/>
+
+<text x="50%" y="105"
+font-size="10"
+text-anchor="middle"
+fill="#323232">
+Connecting people
+</text>
+
+</svg>
+
+</div>
+
+<p>
+A global community where people from different cultures and ideas
+can collaborate. Working together to build a fair, peaceful,
+and shared future.
+</p>
+
+<a href="#" class="cta-button">Join the Community</a>
+
+</header>
+
+<section class="values">
+
+<div class="value-item">
+<h3>Collaboration</h3>
+<p>People from different cultures working together.</p>
+</div>
+
+<div class="value-item">
+<h3>Shared Future</h3>
+<p>Building fairness, peace, and opportunity for all.</p>
+</div>
+
+<div class="value-item">
+<h3>Global Community</h3>
+<p>A safe platform for everyone, everywhere.</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 Common Ground Network | commonground.net
+</footer>
+
+</body>
+</html>
